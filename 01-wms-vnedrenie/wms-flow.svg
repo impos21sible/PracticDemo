@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Путь товара на складе при внедрении WMS</title>
+  <desc id="desc">Схема: приемка, контроль данных, размещение, отбор, упаковка и отгрузка. Внизу показаны контрольные точки внедрения.</desc>
+  <rect width="1200" height="640" fill="#f7f9fc"/>
+  <text x="70" y="74" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172b4d">Путь товара в WMS</text>
+  <text x="70" y="112" font-family="Arial, sans-serif" font-size="20" fill="#5e6c84">Демонстрационная схема для статьи о подготовке склада</text>
+  <g font-family="Arial, sans-serif">
+    <g>
+      <rect x="70" y="190" width="145" height="110" rx="18" fill="#d9eafe"/>
+      <text x="142" y="238" text-anchor="middle" font-size="22" font-weight="700" fill="#0b4f8a">Приемка</text>
+      <text x="142" y="268" text-anchor="middle" font-size="16" fill="#172b4d">ТСД, документы,</text>
+      <text x="142" y="289" text-anchor="middle" font-size="16" fill="#172b4d">коды маркировки</text>
+    </g>
+    <g>
+      <rect x="265" y="190" width="145" height="110" rx="18" fill="#e5f3e9"/>
+      <text x="337" y="238" text-anchor="middle" font-size="22" font-weight="700" fill="#246b39">Контроль</text>
+      <text x="337" y="268" text-anchor="middle" font-size="16" fill="#172b4d">сверка товара</text>
+      <text x="337" y="289" text-anchor="middle" font-size="16" fill="#172b4d">и данных</text>
+    </g>
+    <g>
+      <rect x="460" y="190" width="145" height="110" rx="18" fill="#fff1cf"/>
+      <text x="532" y="238" text-anchor="middle" font-size="22" font-weight="700" fill="#815b00">Размещение</text>
+      <text x="532" y="268" text-anchor="middle" font-size="16" fill="#172b4d">адрес ячейки,</text>
+      <text x="532" y="289" text-anchor="middle" font-size="16" fill="#172b4d">ограничения</text>
+    </g>
+    <g>
+      <rect x="655" y="190" width="145" height="110" rx="18" fill="#f3e8ff"/>
+      <text x="727" y="238" text-anchor="middle" font-size="22" font-weight="700" fill="#6b3c9a">Отбор</text>
+      <text x="727" y="268" text-anchor="middle" font-size="16" fill="#172b4d">задание, маршрут,</text>
+      <text x="727" y="289" text-anchor="middle" font-size="16" fill="#172b4d">проверка</text>
+    </g>
+    <g>
+      <rect x="850" y="190" width="145" height="110" rx="18" fill="#ffe6df"/>
+      <text x="922" y="238" text-anchor="middle" font-size="22" font-weight="700" fill="#9f3d23">Упаковка</text>
+      <text x="922" y="268" text-anchor="middle" font-size="16" fill="#172b4d">этикетка,</text>
+      <text x="922" y="289" text-anchor="middle" font-size="16" fill="#172b4d">комплектность</text>
+    </g>
+    <g>
+      <rect x="1045" y="190" width="110" height="110" rx="18" fill="#dff5f2"/>
+      <text x="1100" y="238" text-anchor="middle" font-size="22" font-weight="700" fill="#1b7268">Отгрузка</text>
+      <text x="1100" y="268" text-anchor="middle" font-size="16" fill="#172b4d">передача</text>
+      <text x="1100" y="289" text-anchor="middle" font-size="16" fill="#172b4d">перевозчику</text>
+    </g>
+    <g stroke="#7a869a" stroke-width="4" fill="none">
+      <path d="M215 245H255"/><path d="M410 245H450"/><path d="M605 245H645"/><path d="M800 245H840"/><path d="M995 245H1035"/>
+    </g>
+    <g fill="#7a869a">
+      <path d="M255 237l12 8-12 8z"/><path d="M450 237l12 8-12 8z"/><path d="M645 237l12 8-12 8z"/><path d="M840 237l12 8-12 8z"/><path d="M1035 237l12 8-12 8z"/>
+    </g>
+    <rect x="70" y="385" width="1085" height="168" rx="18" fill="#fff" stroke="#dfe5ef" stroke-width="2"/>
+    <text x="104" y="430" font-size="24" font-weight="700" fill="#172b4d">Что проверить до запуска</text>
+    <g font-size="18" fill="#334e68">
+      <text x="104" y="475">1. карточки товаров и остатки</text>
+      <text x="420" y="475">2. адресное хранение</text>
+      <text x="710" y="475">3. Wi-Fi, ТСД и принтеры</text>
+      <text x="104" y="517">4. исключения в процессах</text>
+      <text x="420" y="517">5. обучение по ролям</text>
+      <text x="710" y="517">6. канал поддержки на запуске</text>
+    </g>
+  </g>
+</svg>
