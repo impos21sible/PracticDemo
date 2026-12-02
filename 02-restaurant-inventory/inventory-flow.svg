@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Контроль учёта ингредиентов в ресторане</title>
+  <desc id="desc">Схема показывает путь продукта от приемки до инвентаризации и отчетности.</desc>
+  <rect width="1200" height="640" fill="#fbfaf7"/>
+  <g font-family="Arial, sans-serif">
+    <text x="70" y="74" font-size="34" font-weight="700" fill="#352b22">Учёт ингредиентов: где появляются расхождения</text>
+    <text x="70" y="112" font-size="20" fill="#746a60">Демонстрационная схема для B2B-материала о ресторанном учёте</text>
+    <g>
+      <rect x="70" y="188" width="195" height="122" rx="18" fill="#fde6c7"/>
+      <text x="167" y="238" text-anchor="middle" font-size="23" font-weight="700" fill="#8d4f00">Приёмка</text>
+      <text x="167" y="269" text-anchor="middle" font-size="16" fill="#4d3b2d">вес, единицы,</text>
+      <text x="167" y="291" text-anchor="middle" font-size="16" fill="#4d3b2d">накладная</text>
+    </g>
+    <g>
+      <rect x="340" y="188" width="195" height="122" rx="18" fill="#e6efdb"/>
+      <text x="437" y="238" text-anchor="middle" font-size="23" font-weight="700" fill="#45662d">Склад</text>
+      <text x="437" y="269" text-anchor="middle" font-size="16" fill="#364d2c">перемещения,</text>
+      <text x="437" y="291" text-anchor="middle" font-size="16" fill="#364d2c">сроки годности</text>
+    </g>
+    <g>
+      <rect x="610" y="188" width="195" height="122" rx="18" fill="#dcecf8"/>
+      <text x="707" y="238" text-anchor="middle" font-size="23" font-weight="700" fill="#215b8d">Кухня</text>
+      <text x="707" y="269" text-anchor="middle" font-size="16" fill="#244562">техкарты,</text>
+      <text x="707" y="291" text-anchor="middle" font-size="16" fill="#244562">списания</text>
+    </g>
+    <g>
+      <rect x="880" y="188" width="250" height="122" rx="18" fill="#f2e1f8"/>
+      <text x="1005" y="238" text-anchor="middle" font-size="23" font-weight="700" fill="#713b84">Инвентаризация</text>
+      <text x="1005" y="269" text-anchor="middle" font-size="16" fill="#4c2a59">факт против учёта,</text>
+      <text x="1005" y="291" text-anchor="middle" font-size="16" fill="#4c2a59">разбор причин</text>
+    </g>
+    <g stroke="#86796b" stroke-width="4" fill="none">
+      <path d="M265 249H330"/><path d="M535 249H600"/><path d="M805 249H870"/>
+    </g>
+    <g fill="#86796b">
+      <path d="M330 241l12 8-12 8z"/><path d="M600 241l12 8-12 8z"/><path d="M870 241l12 8-12 8z"/>
+    </g>
+    <rect x="70" y="380" width="1060" height="178" rx="18" fill="#fff" stroke="#e5ded6" stroke-width="2"/>
+    <text x="104" y="426" font-size="24" font-weight="700" fill="#352b22">Пример контрольной таблицы</text>
+    <g font-size="18">
+      <text x="105" y="470" fill="#746a60">Точка контроля</text>
+      <text x="480" y="470" fill="#746a60">Что сверять</text>
+      <text x="830" y="470" fill="#746a60">Риск при ошибке</text>
+      <line x1="104" y1="487" x2="1095" y2="487" stroke="#e5ded6"/>
+      <text x="105" y="525" fill="#352b22">Приёмка</text>
+      <text x="480" y="525" fill="#352b22">вес и единицы измерения</text>
+      <text x="830" y="525" fill="#352b22">неверные остатки</text>
+      <text x="105" y="554" fill="#352b22">Списание</text>
+      <text x="480" y="554" fill="#352b22">техкарта и причина списания</text>
+      <text x="830" y="554" fill="#352b22">искажение себестоимости</text>
+    </g>
+  </g>
+</svg>
