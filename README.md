@@ -4,11 +4,18 @@
 
 Все кейсы учебные. Я не приписываю им коммерческие публикации, трафик или результаты, которых не было.
 
-## Материалы
+## Проекты
 
-1. [Как подготовить склад к внедрению WMS](01-wms-vnedrenie/README.md)
-2. [Как ресторану навести порядок в учёте ингредиентов](02-restaurant-inventory/README.md)
-3. [Как подготовить корпоративную базу знаний для RAG](03-rag-knowledge-base/README.md)
+1. [WMS: статья и интерактивный дашборд](01-wms-vnedrenie/README.md)  
+   Код: `dashboard.html`, `wms-app.js`, `logic.js`, `logic.test.mjs`
+2. [Учёт ингредиентов: статья и анализатор расхождений](02-restaurant-inventory/README.md)  
+   Код: `dashboard.html`, `inventory-app.js`, `logic.js`, `logic.test.mjs`
+3. [RAG: статья и панель проверки качества](03-rag-knowledge-base/README.md)  
+   Код: `dashboard.html`, `rag-app.js`, `logic.js`, `logic.test.mjs`
+
+## Что есть в коде
+
+Каждый проект запускается без зависимостей: достаточно открыть `dashboard.html` в браузере. В папке есть `package.json` и тест для чистой логики. Тест запускается командой `npm test`.
 
 ## Что я делал
 
