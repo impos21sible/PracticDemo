@@ -1,0 +1,8 @@
+{
+  "name": "restaurant-inventory-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node logic.test.mjs"
+  }
+}
