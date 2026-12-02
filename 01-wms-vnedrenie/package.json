@@ -1,0 +1,8 @@
+{
+  "name": "wms-readiness-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node logic.test.mjs"
+  }
+}
