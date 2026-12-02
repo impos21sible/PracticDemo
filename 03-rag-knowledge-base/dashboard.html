@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RAG quality check</title>
+  <link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Демонстрационный проект</p>
+        <h1>Панель проверки качества RAG-базы знаний</h1>
+        <p class="lead">Мини-инструмент для ручной оценки ответов: проверяет опору на источник, наличие ссылки и полезность ответа для пользователя.</p>
+      </div>
+      <aside class="note">Набор вопросов и результаты созданы для демонстрации. Это не данные реальной внутренней базы знаний.</aside>
+    </header>
+    <section class="grid" id="metrics"></section>
+    <section class="panel">
+      <h2>Тестовый набор вопросов</h2>
+      <div class="actions">
+        <label>Показать <select id="filter"><option value="all">все проверки</option><option value="bad">только проблемные</option><option value="good">успешные проверки</option></select></label>
+        <button id="refresh">Пересчитать метрики</button>
+      </div>
+      <table>
+        <thead><tr><th>Вопрос</th><th>Источник</th><th>Опора на данные</th><th>Полезность</th></tr></thead>
+        <tbody id="cases"></tbody>
+      </table>
+    </section>
+    <footer>Стек: html, css, javascript. Запуск: открыть dashboard.html в браузере.</footer>
+  </main>
+  <script type="module" src="./rag-app.js"></script>
+</body>
+</html>
