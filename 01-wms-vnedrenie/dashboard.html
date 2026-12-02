@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WMS readiness dashboard</title>
+  <link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Демонстрационный проект</p>
+        <h1>Панель готовности склада к запуску WMS</h1>
+        <p class="lead">Небольшой интерактивный дашборд для руководителя запуска. Он собирает статус подготовки по данным, оборудованию, интеграциям и обучению.</p>
+      </div>
+      <aside class="note">Все данные тестовые. Проект показывает логику интерфейса и расчёта рисков, а не данные действующего склада.</aside>
+    </header>
+    <section class="grid" id="metrics"></section>
+    <section class="panel">
+      <h2>Контрольные точки</h2>
+      <div class="actions">
+        <label>Показать <select id="filter"><option value="all">все статусы</option><option value="blocked">только блокеры</option><option value="review">нужно проверить</option><option value="ready">готово</option></select></label>
+        <button id="reset">Вернуть тестовые данные</button>
+      </div>
+      <table>
+        <thead><tr><th>Направление</th><th>Проверка</th><th>Ответственный</th><th>Статус</th></tr></thead>
+        <tbody id="checks"></tbody>
+      </table>
+    </section>
+    <footer>Стек: html, css, javascript. Запуск: открыть dashboard.html в браузере.</footer>
+  </main>
+  <script type="module" src="./wms-app.js"></script>
+</body>
+</html>
