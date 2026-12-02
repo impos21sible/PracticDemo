@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Подготовка базы знаний для RAG</title>
+  <desc id="desc">Схема подготовки документов, разбиения на фрагменты, поиска, reranking и оценки ответа модели.</desc>
+  <rect width="1200" height="640" fill="#f7f8fc"/>
+  <g font-family="Arial, sans-serif">
+    <text x="70" y="74" font-size="34" font-weight="700" fill="#1d2540">Как работает подготовленная база знаний для RAG</text>
+    <text x="70" y="112" font-size="20" fill="#68708a">Демонстрационная схема для технического B2B-материала</text>
+    <g>
+      <rect x="70" y="192" width="175" height="112" rx="18" fill="#e0e9ff"/>
+      <text x="157" y="239" text-anchor="middle" font-size="22" font-weight="700" fill="#264a9e">Документы</text>
+      <text x="157" y="269" text-anchor="middle" font-size="16" fill="#1d2540">регламенты, FAQ,</text>
+      <text x="157" y="289" text-anchor="middle" font-size="16" fill="#1d2540">инструкции</text>
+    </g>
+    <g>
+      <rect x="295" y="192" width="175" height="112" rx="18" fill="#dff4eb"/>
+      <text x="382" y="239" text-anchor="middle" font-size="22" font-weight="700" fill="#196a4b">Подготовка</text>
+      <text x="382" y="269" text-anchor="middle" font-size="16" fill="#1d2540">очистка, OCR,</text>
+      <text x="382" y="289" text-anchor="middle" font-size="16" fill="#1d2540">метаданные</text>
+    </g>
+    <g>
+      <rect x="520" y="192" width="175" height="112" rx="18" fill="#fff1cf"/>
+      <text x="607" y="239" text-anchor="middle" font-size="22" font-weight="700" fill="#825d00">Чанкинг</text>
+      <text x="607" y="269" text-anchor="middle" font-size="16" fill="#1d2540">фрагменты,</text>
+      <text x="607" y="289" text-anchor="middle" font-size="16" fill="#1d2540">связи, версии</text>
+    </g>
+    <g>
+      <rect x="745" y="192" width="175" height="112" rx="18" fill="#f2e4fb"/>
+      <text x="832" y="239" text-anchor="middle" font-size="22" font-weight="700" fill="#723a8a">Поиск</text>
+      <text x="832" y="269" text-anchor="middle" font-size="16" fill="#1d2540">vector + keyword,</text>
+      <text x="832" y="289" text-anchor="middle" font-size="16" fill="#1d2540">reranking</text>
+    </g>
+    <g>
+      <rect x="970" y="192" width="160" height="112" rx="18" fill="#fee3df"/>
+      <text x="1050" y="239" text-anchor="middle" font-size="22" font-weight="700" fill="#993a2a">Ответ</text>
+      <text x="1050" y="269" text-anchor="middle" font-size="16" fill="#1d2540">LLM с ссылкой</text>
+      <text x="1050" y="289" text-anchor="middle" font-size="16" fill="#1d2540">на источник</text>
+    </g>
+    <g stroke="#7d859b" stroke-width="4" fill="none">
+      <path d="M245 248H285"/><path d="M470 248H510"/><path d="M695 248H735"/><path d="M920 248H960"/>
+    </g>
+    <g fill="#7d859b">
+      <path d="M285 240l12 8-12 8z"/><path d="M510 240l12 8-12 8z"/><path d="M735 240l12 8-12 8z"/><path d="M960 240l12 8-12 8z"/>
+    </g>
+    <rect x="70" y="384" width="1060" height="166" rx="18" fill="#fff" stroke="#e1e5ef" stroke-width="2"/>
+    <text x="104" y="428" font-size="24" font-weight="700" fill="#1d2540">Что проверять после запуска</text>
+    <g font-size="18" fill="#35405f">
+      <text x="105" y="473">• есть ли ответ в источниках</text>
+      <text x="430" y="473">• верно ли выбраны фрагменты</text>
+      <text x="760" y="473">• указаны ли ссылки на документы</text>
+      <text x="105" y="517">• не устарела ли версия регламента</text>
+      <text x="430" y="517">• понятен ли ответ пользователю</text>
+      <text x="760" y="517">• какие вопросы остаются без ответа</text>
+    </g>
+  </g>
+</svg>
